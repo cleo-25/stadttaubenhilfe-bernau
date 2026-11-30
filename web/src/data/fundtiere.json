@@ -15,9 +15,9 @@
     "mobileFrameRatio": "4 / 3"
   },
   "alert": {
-    "eyebrow": "Erster Schritt",
-    "title": "Erst sichern. Nichts einflößen. Dann melden.",
-    "text": "Bitte nicht abwarten bei Blut, hängendem Flügel, Schnüren oder Fäden an den Füßen, Katzen- oder Hundekontakt, Scheibenanflug, Jungtier am Boden, starkem Aufplustern oder geschlossenen Augen."
+    "eyebrow": "Wichtiger Hinweis",
+    "title": "Keine Abholung. Abgabe nur nach Rücksprache.",
+    "text": "Wir sind ein ehrenamtlicher Verein und können keine Tiere abholen. Bitte sichere Fundtiere immer selbst. Nach vorheriger Rücksprache kannst du das gesicherte Tier bei uns abgeben."
   },
   "checklistIntro": {
     "title": "Drei einfache Schritte",
